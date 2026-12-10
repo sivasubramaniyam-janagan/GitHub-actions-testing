@@ -17,4 +17,11 @@ else
     exit 1
 fi
 
+if grep -q "<button>" index.html; then
+    echo "PASS: Button exists"
+else
+    echo "FAIL: Button missing"
+    exit 1
+fi
+
 echo "All tests passed!"
